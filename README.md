@@ -1,5 +1,8 @@
 ## Play Poker
 
+### Setup
+cd into `/home/coder/project` and run `source /home/coder/venv/bin/activate`
+
 ### Instructions
 
 Your goal is to learn to build real-world simulations using command-line tools. 
